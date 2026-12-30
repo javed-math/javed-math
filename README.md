@@ -1,4 +1,4 @@
-# Hi, I'm Shamser 👋
+# Hi, I'm Md Shamser Ali Javed👋
 
 PhD in Computational and Applied Mathematics (Southern Methodist University (SMU)). I turn messy data into clear stories using SQL, Tableau, and Python.
 
