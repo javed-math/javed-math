@@ -8,7 +8,7 @@ SQL (BigQuery) · Python (pandas, scikit-learn, Plotly, Streamlit) · Tableau ·
 ## 📊 Featured Projects
 | Project | Question it answers | Tools |
 |---------|--------------------|-------|
-|[Hurricane Intensity Analysis](https://github.com/javed-math/Hurricane-Intensity-Analysis) | Are Atlantic hurricanes getting more intense? | SQL (BigQuery), Tableau, Python | 
+|[Hurricane Intensity Analysis](https://github.com/javed-math/Hurricane-Intensity-Analysis) | Are Atlantic hurricanes getting more intense? | SQL (BigQuery), [Tableau](https://public.tableau.com/views/HurricaneIntensityAnalysis/Dashboard), [Python app](https://hurricane-intensity-analysis-mgons4sgg83zfzxrnjbsqu.streamlit.app/) | 
 
 ## 📫 Connect
 - LinkedIn: https://www.linkedin.com/in/md-shamser-ali-javed-ph-d-a84058121/
